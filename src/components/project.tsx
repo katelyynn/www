@@ -7,6 +7,8 @@ const listStyles = css`
 		grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
 		gap: 10px;
 		width: 100%;
+
+		margin-top: 10px;
 	}
 `;
 
@@ -31,10 +33,6 @@ const styles = css`
 		flex-direction: column;
 
 		&:hover {
-			.image {
-				transform: translateY(-1px) scale(1.02);
-			}
-
 			.title {
 				color: oklch(var(--l4-c));
 				text-decoration-color: oklch(var(--l3-c)/60%);
@@ -52,7 +50,7 @@ const styles = css`
 		justify-content: center;
 		align-items: center;
 
-		background: oklch(var(--b6) / 50%);
+		background: oklch(var(--b5) / 50%);
 		border-radius: 6px;
 		color: oklch(var(--c3) / 60%);
 		font-size: 22px;
@@ -115,6 +113,10 @@ const styles = css`
 		position: absolute;
 		inset: 0;
 		z-index: 3;
+
+		&:before {
+			display: none;
+		}
 	}
 `;
 
@@ -135,7 +137,7 @@ export function Project({
 					</div>
 				)}
 			<div class='info'>
-				<h5>{project.name}</h5>
+				<h5 class='title'>{project.name}</h5>
 				<p class='years'>
 					{project.end_year
 						? `${project.start_year}—${project.end_year}`

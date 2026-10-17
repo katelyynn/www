@@ -1,19 +1,15 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@404/aether@0.4": "0.4.0",
-    "jsr:@404/imouto@~0.2.4": "0.2.4",
-    "jsr:@404/varnish@0.2": "0.2.0",
+    "jsr:@404/aether@^1.4.0": "1.4.0",
+    "jsr:@404/imouto@^1.4.0": "1.4.0",
     "jsr:@deno/esbuild-plugin@^1.2.1": "1.2.1",
     "jsr:@deno/loader@~0.3.10": "0.3.14",
-    "jsr:@july/snarl@^1.2.0": "1.3.2",
-    "jsr:@july/snarl@^1.3.1": "1.3.2",
-    "jsr:@july/snarl@^1.3.2": "1.3.2",
-    "jsr:@minify-html/deno@~0.18.1": "0.18.1",
-    "jsr:@std/assert@1": "1.0.19",
-    "jsr:@std/async@^1.5.0": "1.5.0",
+    "jsr:@july/snarl@^2.4.0": "2.4.0",
+    "jsr:@std/assert@^1.0.19": "1.0.19",
+    "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/bytes@^1.0.6": "1.0.6",
-    "jsr:@std/data-structures@^1.1.1": "1.1.2",
+    "jsr:@std/data-structures@^1.1.3": "1.1.3",
     "jsr:@std/encoding@^1.0.11": "1.0.11",
     "jsr:@std/fmt@^1.0.10": "1.0.10",
     "jsr:@std/fs@^1.0.24": "1.0.24",
@@ -23,19 +19,19 @@
     "jsr:@std/path@^1.1.1": "1.1.6",
     "jsr:@std/path@^1.1.5": "1.1.6",
     "jsr:@std/path@^1.1.6": "1.1.6",
-    "jsr:@std/streams@^1.1.2": "1.1.2",
+    "jsr:@std/streams@^1.2.0": "1.2.0",
     "npm:@mingcute/icons@^3.0.2": "3.0.2",
     "npm:esbuild@~0.25.5": "0.25.12",
     "npm:esbuild@~0.28.2": "0.28.2",
     "npm:meriyah@^7.3.1": "7.3.1"
   },
   "jsr": {
-    "@404/aether@0.4.0": {
-      "integrity": "a75a5531dd380beb8b88a08c00641c6d6b809d380ae42fdb03d31647dfa2e44e",
+    "@404/aether@1.4.0": {
+      "integrity": "c7140498c06868805c9d0f3d455d8b3bf314933944e4f4244c5ec3dd7d643c99",
       "dependencies": [
         "jsr:@404/imouto",
         "jsr:@deno/esbuild-plugin",
-        "jsr:@july/snarl@^1.3.2",
+        "jsr:@july/snarl",
         "jsr:@std/fmt",
         "jsr:@std/fs",
         "jsr:@std/path@^1.1.6",
@@ -43,21 +39,13 @@
         "npm:meriyah"
       ]
     },
-    "@404/imouto@0.2.4": {
-      "integrity": "4d9dfc2cd6b02da34f284770aae6c184851473d036bf4874f8f7c3096eaeb44c",
+    "@404/imouto@1.4.0": {
+      "integrity": "2c4caa81ba4d649cf37da684aec63f509a1aa5d6e2ca3fbeba2f348d1d8ac13a",
       "dependencies": [
-        "jsr:@404/varnish",
-        "jsr:@july/snarl@^1.3.1",
+        "jsr:@july/snarl",
         "jsr:@std/fmt",
         "jsr:@std/fs",
         "jsr:@std/path@^1.1.6"
-      ]
-    },
-    "@404/varnish@0.2.0": {
-      "integrity": "52cb13d771d13ff00e5d9c550b9b82484470d67652a35b73f22a6ce1317bb25c",
-      "dependencies": [
-        "jsr:@july/snarl@^1.2.0",
-        "jsr:@minify-html/deno"
       ]
     },
     "@deno/esbuild-plugin@1.2.1": {
@@ -71,8 +59,8 @@
     "@deno/loader@0.3.14": {
       "integrity": "97bc63a6cc2d27a60bcdc953f588c5213331d866d44212eebb24cebfb9b011ca"
     },
-    "@july/snarl@1.3.2": {
-      "integrity": "6095d54cb0b2d79c53528415766c7389985dcaa7cd2470056bbf4381c52b5da0",
+    "@july/snarl@2.4.0": {
+      "integrity": "43537860ad772fdcd80cd66ebfd68b185797cf639b0749e0cc4b4284961034ef",
       "dependencies": [
         "jsr:@std/async",
         "jsr:@std/encoding",
@@ -82,17 +70,14 @@
         "jsr:@std/streams"
       ]
     },
-    "@minify-html/deno@0.18.1": {
-      "integrity": "1af76557adea9ee1e28759f653ec5a35e9c006e2abe73b65e4944aa821711ed1"
-    },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
       "dependencies": [
         "jsr:@std/internal@^1.0.12"
       ]
     },
-    "@std/async@1.5.0": {
-      "integrity": "4c1f22d287a17ad7d8643b1952bc5a4d21e5d8b68dc8c20d8268eecc69096e82",
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86",
       "dependencies": [
         "jsr:@std/data-structures"
       ]
@@ -100,8 +85,8 @@
     "@std/bytes@1.0.6": {
       "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
     },
-    "@std/data-structures@1.1.2": {
-      "integrity": "2471377c9e0051f9ec34e57d0ebd0ad133a5a889677446ec6ba9938e4e102918"
+    "@std/data-structures@1.1.3": {
+      "integrity": "a5ec67199e79ee5b29123474d93fa9a47701ec08a4ef3bd1b623a36476306c5b"
     },
     "@std/encoding@1.0.11": {
       "integrity": "e7cef2f0b3153bccc17431e7c864a1de03a4b6d9647389c43e08aaa775d37385"
@@ -128,8 +113,8 @@
         "jsr:@std/internal@^1.0.14"
       ]
     },
-    "@std/streams@1.1.2": {
-      "integrity": "0249bf9b78a999f57032ca4d8e7ccaa57579090242640b35ddc948fbb745d3af",
+    "@std/streams@1.2.0": {
+      "integrity": "256b934254778f2bf45f5713b934209ff29e9b4b7fd4ec095219966813758c5f",
       "dependencies": [
         "jsr:@std/bytes"
       ]
@@ -471,8 +456,8 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@404/aether@0.4",
-      "jsr:@std/assert@1",
+      "jsr:@404/aether@^1.4.0",
+      "jsr:@std/assert@^1.0.19",
       "npm:@mingcute/icons@^3.0.2"
     ]
   }

@@ -238,6 +238,7 @@ table {
 
 body {
 	background-color: #3C3A2C;
+	background-image: url('/bg.webp');
 
 	--gap: 10px;
 

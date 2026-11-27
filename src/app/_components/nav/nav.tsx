@@ -117,6 +117,10 @@ export const KathyNav = () => {
 						<Badge src="/darwin.gif" alt="sm" />
 						<Badge src="/apple.gif" alt="sm" />
 					</div>
+					<div className={styles.badgePlaceholder}>
+						<span className={styles.badgeTop}>+ yours!</span>
+						if we talk we can trade badges :3
+					</div>
 				</nav>
 			</div>
 		</>

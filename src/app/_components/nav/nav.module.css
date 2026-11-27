@@ -39,3 +39,27 @@
 		content: "\00BB \0020";
 	}
 }
+
+
+.badgePlaceholder {
+	border: 1px dotted currentColor;
+
+	width: 100%;
+	padding: 4px;
+
+	margin-top: 6px;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+
+	font-size: 0.9em;
+}
+
+.badgeTop {
+	font-size: 1.1em;
+	line-height: 1.2em;
+	font-weight: bold;
+}

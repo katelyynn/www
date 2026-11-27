@@ -354,14 +354,30 @@ h1 {
 
 h2 {
 	color: #3C3A2C;
-	font-size: 1.4em;
-	font-weight: bold;
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 1.5em;
+	font-style: italic;
 
 	height: 26px;
-	margin-bottom: 10px;
+	margin-bottom: 16px;
 
 	display: flex;
 	align-items: center;
+	position: relative;
+
+	&:before {
+		content: '';
+		position: absolute;
+		pointer-events: none;
+
+		top: 24px;
+		left: 0;
+		right: 0;
+		height: 26px;
+		background-image: url('/head.webp');
+		background-size: 100%;
+		background-repeat: no-repeat;
+	}
 }
 
 h3 {
@@ -369,6 +385,10 @@ h3 {
 	font-size: 1.1em;
 	font-weight: bold;
 	margin-bottom: 10px;
+
+	&+p {
+		margin-top: unset;
+	}
 }
 
 h4 {
@@ -596,11 +616,8 @@ sub {
 
 .alert {
 	position: relative;
-	padding: 8px 10px;
-	margin: 10px 0;
-	background: var(--quote);
-	border-radius: 8px;
-	font-size: 14px;
+	font-size: 1.1em;
+	margin-top: 10px;
 }
 
 .top {

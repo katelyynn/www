@@ -1,15 +1,10 @@
 .quote {
-    background: linear-gradient(180deg, transparent, oklch(var(--h4) / 20%));
-    padding: 10px;
-    border-radius: inherit;
+	border: 1px solid #3C3A2C33;
+	padding: 6px;
+	margin-top: 10px;
+}
 
-    .identity {
-        color: oklch(var(--l3-c));
-        width: 100%;
-        display: block;
-        font-size: 13px;
-        margin-top: 6px;
-    }
-
-    margin-top: 10px;
+.identity {
+	font-size: 0.9em;
+	opacity: 0.7;
 }

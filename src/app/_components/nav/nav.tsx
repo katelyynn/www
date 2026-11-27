@@ -1,132 +1,156 @@
 "use client";
 
-import React from 'react';
+import React from "react";
 import styles from "./nav.module.css";
 
-import { usePathname } from 'next/navigation';
-import { KathyClicky } from '../clicky/clicky';
-import { Badge } from '../badge/badge';
-import { IconBriefcaseFilled, IconClefStaff, IconCrop, IconHeart, IconHeartFilled, IconMeteorFilled, IconNotebook } from '@tabler/icons-react';
+import { usePathname } from "next/navigation";
+import { KathyClicky } from "../clicky/clicky";
+import { Badge } from "../badge/badge";
+import {
+	IconBriefcaseFilled,
+	IconClefStaff,
+	IconCrop,
+	IconHeart,
+	IconHeartFilled,
+	IconMeteorFilled,
+	IconNotebook,
+} from "@tabler/icons-react";
+
+import Link from "next/link";
 
 export const KathyNav = () => {
-    const route = usePathname();
+	const route = usePathname();
 
-    const links = {
-        lastfm: 'dressupdarling',
-        discogs: 'longsocks',
-        github: 'katelyynn',
-        aoty: 'clairedoll',
-        anilist: 'rizukyun',
-        rym: 'kateshapedbox',
-        modrinth: 'kate',
-        rec: 'miku'
-    }
+	const links = {
+		lastfm: "dressupdarling",
+		discogs: "longsocks",
+		github: "katelyynn",
+		aoty: "clairedoll",
+		anilist: "rizukyun",
+		rym: "kateshapedbox",
+		modrinth: "kate",
+		rec: "miku",
+	};
 
-    return (
-        <>
-            <div className={styles.side}>
-                <nav className={styles.nav}>
-                    <KathyClicky
-                        elem="link"
-                        link="/"
-                        primary={route == '/'}
-                        cloak="tab"
-                    >
-                        <IconMeteorFilled className={styles.icon} />
-                        me!
-                    </KathyClicky>
-                    <KathyClicky
-                        elem="link"
-                        link="/work"
-                        primary={route == '/work'}
-                        cloak="tab"
-                    >
-                        <IconBriefcaseFilled className={styles.icon} />
-                        projects
-                    </KathyClicky>
-                    <KathyClicky
-                        elem="link"
-                        link="/mus"
-                        primary={route == '/mus'}
-                        cloak="tab"
-                    >
-                        <IconClefStaff className={styles.icon} />
-                        music
-                    </KathyClicky>
-                    <KathyClicky
-                        elem="link"
-                        link="/diary"
-                        primary={route.startsWith('/diary')}
-                        cloak="tab"
-                    >
-                        <IconNotebook className={styles.icon} />
-                        diary
-                    </KathyClicky>
-                    <KathyClicky
-                        elem="link"
-                        link="/sponsor"
-                        primary={route == '/sponsor'}
-                        cloak="tab"
-                    >
-                        <IconHeartFilled className={styles.icon} />
-                        sponsor
-                    </KathyClicky>
-                    <KathyClicky
-                        elem="link"
-                        link="/crop"
-                        primary={route == '/crop'}
-                        cloak="tab"
-                    >
-                        <IconCrop className={styles.icon} />
-                        crop
-                    </KathyClicky>
-                </nav>
-                <nav className={`${styles.nav}`}>
-                    <h2>social:</h2>
-                    <KathyClicky cloak="tab" colour="social" link={`https://last.fm/user/${links.lastfm}`} elem="a">
-                        last.fm <i>@{links.lastfm}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://www.discogs.com/user/${links.discogs}/collection`} elem="a">
-                        discogs <i>@{links.discogs}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://github.com/${links.github}`} elem="a">
-                        github <i>@{links.github}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://modrinth.com/user/${links.modrinth}`} elem="a">
-                        modrinth <i>@{links.modrinth}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://www.albumoftheyear.org/user/${links.aoty}`} elem="a">
-                        aoty <i>@{links.aoty}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://record.club/${links.rec}`} elem="a">
-                        record.club <i>@{links.rec}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://anilist.co/user/${links.anilist}`} elem="a">
-                        anilist <i>@{links.anilist}</i>
-                    </KathyClicky>
-                    <KathyClicky cloak="tab" colour="social" link={`https://rateyourmusic.com/~${links.rym}`} elem="a">
-                        rym <i>@{links.rym}</i>
-                    </KathyClicky>
-                </nav>
-                <nav className={`${styles.nav}`}>
-                    <h2>badges:</h2>
-                    <div className="badges">
-                        <Badge url="https://katelyn.moe/8831.png" src="/8831.png" alt="katelyn.moe - add my badge!!" />
-                        <Badge url="https://hazey.moe" src="https://hazey.moe/banner.png" alt="hazey my lovely wife" />
-                        <Badge url="https://kyu.re" iframe="https://kyu.re/button.min.html" alt="lívia!!" />
-                        <Badge url="https://paige.moe" src="https://paige.moe/88x31.gif" alt="paige!!" />
-                        <Badge url="https://nin0.dev" src="https://files.nin0.dev/88x31.png" alt="nina!!" />
-                        <Badge src="/sm.jpg" alt="sm" />
-                        <Badge src="/darwin.gif" alt="sm" />
-                        <Badge src="/apple.gif" alt="sm" />
-                    </div>
-                    <div className={styles.extra}>
-                        made with love by me, 2026
-                    </div>
-                </nav>
-            </div>
-        </>
-    );
+	return (
+		<>
+			<div className={styles.side}>
+				<nav className={styles.nav}>
+					<h2>explore</h2>
+					<NavItem link="/">
+						me!
+					</NavItem>
+					<NavItem link="/work">
+						projects
+					</NavItem>
+					<NavItem link="/mus">
+						music
+					</NavItem>
+					<NavItem link="/diary">
+						diary
+					</NavItem>
+					<NavItem link="/sponsor">
+						sponsor
+					</NavItem>
+					<NavItem link="/crop">
+						crop
+					</NavItem>
+				</nav>
+				<nav className={`${styles.nav}`}>
+					<h2>social</h2>
+					<NavItem
+						link={`https://last.fm/user/${links.lastfm}`}
+						external
+					>
+						last.fm
+					</NavItem>
+					<NavItem
+						link={`https://www.discogs.com/user/${links.discogs}/collection`}
+						external
+					>
+						discogs
+					</NavItem>
+					<NavItem
+						link={`https://github.com/${links.github}`}
+						external
+					>
+						github
+					</NavItem>
+					<NavItem
+						link={`https://record.club/${links.rec}`}
+						external
+					>
+						record.club
+					</NavItem>
+					<NavItem
+						link={`https://anilist.co/user/${links.anilist}`}
+						external
+					>
+						anilist
+					</NavItem>
+					<NavItem
+						link={`https://modrinth.com/user/${links.modrinth}`}
+						external
+					>
+						modrinth
+					</NavItem>
+				</nav>
+				<nav className={`${styles.nav}`}>
+					<h2>badges</h2>
+					<div className="badges">
+						<Badge
+							url="https://katelyn.moe/8831.png"
+							src="/8831.png"
+							alt="katelyn.moe - add my badge!!"
+						/>
+						<Badge
+							url="https://paige.moe"
+							src="https://paige.moe/88x31.gif"
+							alt="paige!!"
+						/>
+						<Badge
+							url="https://nin0.dev"
+							src="https://files.nin0.dev/88x31.png"
+							alt="nina!!"
+						/>
+						<Badge src="/sm.jpg" alt="sm" />
+						<Badge src="/darwin.gif" alt="sm" />
+						<Badge src="/apple.gif" alt="sm" />
+					</div>
+				</nav>
+			</div>
+		</>
+	);
+};
+
+interface NavItemProps {
+	link: string;
+	external?: boolean;
+	children: React.ReactNode;
+}
+
+function NavItem({
+	link,
+	external = false,
+	children,
+}: NavItemProps) {
+	if (external) {
+		return (
+			<li className={styles.item}>
+				<a className={styles.link} href={link}>
+					{children}
+				</a>
+			</li>
+		);
+	}
+
+	return (
+		<li className={styles.item}>
+			<Link className={styles.link} href={link}>
+				{children}
+			</Link>
+		</li>
+	);
 }
 
 /*

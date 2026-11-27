@@ -1,32 +1,47 @@
 .status {
-    display: flex;
-    flex-direction: column;
+	display: inline;
 
-    background: linear-gradient(180deg, transparent, oklch(var(--h4) / 20%));
-    padding: 6px;
-    border-radius: inherit;
+	position: relative;
 
-    .emoji {
-        font-size: 13px;
-    }
-
-    .content {
-        flex: 1;
-    }
-
-    .time {
-        color: oklch(var(--c3));
-        font-size: 13px;
-    }
-
-    position: relative;
+	&:hover {
+		.content {
+			color: #3C3A2C;
+			text-decoration-color: #3C3A2C;
+		}
+	}
 }
 
-.bottom {
-    display: flex;
-    gap: 4px;
+.content {
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-style: italic;
+	font-size: 1.2em;
+	line-height: 1.3em;
+
+	display: inline;
+	text-decoration-line: underline;
+	text-decoration-thickness: 1;
+	text-decoration-color: transparent;
+}
+
+.time {
+	font-size: 0.9em;
+	opacity: 0.7;
+
+	vertical-align: text-top;
+}
+
+.emoji {
+	font-size: 0.7em;
+	margin-right: 3px;
+
+	vertical-align: text-top;
 }
 
 .quotation {
-    color: oklch(var(--c3));
+	opacity: 0.6;
+}
+
+.bottom {
+	display: inline;
+	margin-left: 10px;
 }

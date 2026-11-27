@@ -40,7 +40,9 @@ export default async function Home() {
 				<Suspense>
 					<Mus />
 				</Suspense>
-				<div className="sep" />
+			</KathyCard>
+			<KathyCard classname="status">
+				<h3>i’m thinking...</h3>
 				<Suspense>
 					<StatusAPI />
 				</Suspense>

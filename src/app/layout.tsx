@@ -58,12 +58,16 @@ export default function RootLayout({
 				<ThemeProvider>
 					<TRPCReactProvider>
 						<NextTopLoader />
-						<main>
-							<KathyNav />
-							<div className="content">
-								{children}
-							</div>
-						</main>
+						<div className="layout">
+							<h1 className="logo">yuzu.pet</h1>
+							<img className="yuzu" src="/yuzu.webp" alt="yuzu" />
+							<main>
+								<KathyNav />
+								<div className="content">
+									{children}
+								</div>
+							</main>
+						</div>
 					</TRPCReactProvider>
 				</ThemeProvider>
 			</body>

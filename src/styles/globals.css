@@ -252,7 +252,7 @@ body {
 	align-items: center;
 	gap: 40px;
 
-	padding: 100px 0 !important;
+	padding: unset !important;
 }
 
 html,
@@ -264,10 +264,15 @@ body {
 main {
 	display: flex;
 	flex-direction: row-reverse;
-	gap: 20px;
+	gap: 60px;
 
 	background: #fff;
-	padding: 10px;
+	padding: 15px;
+	border-radius: 4px;
+	border: 1px solid #2F271D;
+
+	position: relative;
+	z-index: 10;
 }
 
 .content {
@@ -644,12 +649,6 @@ sub {
 	}
 }
 
-.status {
-	display: flex;
-	align-items: center;
-	gap: 4px;
-}
-
 .top-right {
 	position: absolute;
 	top: 10px;
@@ -716,4 +715,43 @@ sub {
 	&:hover {
 		box-shadow: 0 0 0 2px oklch(var(--h3) / 50%), 0 0 0 6px oklch(var(--b6));
 	}
+}
+
+.layout {
+	display: flex;
+	flex-direction: column;
+
+	position: relative;
+
+	padding-top: var(--top);
+
+	--top: 120px;
+}
+
+.yuzu {
+	position: absolute;
+	top: 0;
+	right: 0;
+	z-index: 0;
+
+	width: 280px;
+}
+
+.logo {
+	height: var(--top);
+
+	position: absolute;
+	top: 11px;
+	left: 10px;
+
+	color: #61636A;
+	--size: 72px;
+
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: var(--size);
+	line-height: var(--size);
+	font-weight: normal;
+
+	display: flex;
+	align-items: end;
 }

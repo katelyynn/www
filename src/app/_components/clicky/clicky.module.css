@@ -1,170 +1,149 @@
 .clicky {
-    appearance: none;
-    border: none;
-    padding: 6px 8px;
-    background: oklch(var(--h3)) !important;
-    font-weight: var(--font-weight-md) !important;
-    border-radius: 6px !important;
+	appearance: none;
+	border: 1px solid #3C3A2C33;
+	padding: 2px 4px;
+	background: transparent !important;
 
-    display: flex;
-    align-items: center;
-    gap: 4px;
+	display: flex;
+	align-items: center;
+	gap: 2px;
 
-    &:hover {
-        background: oklch(var(--h3) / 80%) !important;
-    }
+	&:hover {
+		background: #FEF5C588 !important;
+	}
 
-    &:active {
-        background: oklch(var(--h3) / 60%) !important;
-    }
+	&:active {
+		background: #FEF5C5DD !important;
+	}
 
-    color: oklch(var(--c2)) !important;
-    font: inherit;
-    text-decoration: none !important;
+	color: oklch(var(--c2)) !important;
+	font: inherit;
+	text-decoration: none !important;
 
-    user-select: none;
+	user-select: none;
 
-    width: max-content;
+	width: max-content;
 
-    cursor: pointer !important;
+	cursor: pointer !important;
 
-    &.icon {
-        padding: 8px;
-    }
+	&:before {
+		display: none;
+	}
 
-    &:before {
-        display: none;
-    }
+	color: currentColor !important;
 
-    :global(table) & {
-        margin-top: 8px;
-        font-size: 13px;
-    }
-
-    :global(.info) {
-        display: flex;
-        flex-direction: column;
-
-        margin: 0 6px;
-
-        color: inherit;
-        font-size: 10px;
-
-        strong {
-            font-size: 12px;
-            color: inherit;
-            font-weight: bold;
-        }
-    }
-
-    &:not(.tab) {
-        color: oklch(var(--b7)) !important;
-
-        & > :global(.tabler-icon) {
-            width: 14px;
-            height: 14px;
-        }
-    }
+	&> :global(.tabler-icon) {
+		width: 10px;
+		height: 10px;
+	}
 }
 
 .tab {
-    background: oklch(var(--b5) / 30%) !important;
-    border: unset !important;
-    box-shadow: unset !important;
-    filter: none !important;
-    border-radius: 5px;
-    z-index: 100;
+	background: oklch(var(--b5) / 30%) !important;
+	border: unset !important;
+	box-shadow: unset !important;
+	filter: none !important;
+	border-radius: 5px;
+	z-index: 100;
 
-    padding: 7px 14px;
-    font-size: inherit;
-    display: flex;
+	padding: 7px 14px;
+	font-size: inherit;
+	display: flex;
 
-    margin-left: unset;
-    font-weight: 400 !important;
-    text-decoration: none !important;
-    text-shadow: none !important;
+	margin-left: unset;
+	font-weight: 400 !important;
+	text-decoration: none !important;
+	text-shadow: none !important;
 
-    &:hover {
-        background: oklch(var(--b5) / 80%) !important;
-        transition: none;
-    }
+	&:hover {
+		background: oklch(var(--b5) / 80%) !important;
+		transition: none;
+	}
 
-    &:active {
-        background: oklch(var(--b5) / 90%) !important;
-    }
+	&:active {
+		background: oklch(var(--b5) / 90%) !important;
+	}
 
-    &.primary {
-        background: oklch(var(--b5)) !important;
-        font-weight: 500 !important;
-    }
+	&.primary {
+		background: oklch(var(--b5)) !important;
+		font-weight: 500 !important;
+	}
 
-    & > i {
-        font-size: 14px;
-        display: block;
-        text-align: right;
-        font-style: normal;
-        opacity: 0.7;
-    }
+	&>i {
+		font-size: 14px;
+		display: block;
+		text-align: right;
+		font-style: normal;
+		opacity: 0.7;
+	}
 
-    transition-property: background, font-weight;
-    transition-duration: 0.4s;
-    transition-timing-function: var(--trans-function);
+	transition-property: background,
+	font-weight;
+	transition-duration: 0.4s;
+	transition-timing-function: var(--trans-function);
 
-    width: 210px;
+	width: 210px;
 }
 
 .lastdotfm {
-    --hue: 360;
-    --sat: 1.5;
+	--hue: 360;
+	--sat: 1.5;
 }
+
 .discogs {
-    --hue: 30;
+	--hue: 30;
 }
+
 .rym {
-    --hue: 210;
-    --sat: 1.5;
-    --lit: 0.9;
+	--hue: 210;
+	--sat: 1.5;
+	--lit: 0.9;
 }
+
 .github {
-    --hue: 255;
-    --sat: 1.1;
+	--hue: 255;
+	--sat: 1.1;
 }
+
 .osu {
-    --sat: 1.2;
+	--sat: 1.2;
 }
+
 .roblox {
-    --sat: 0;
-    --lit: 1.2;
+	--sat: 0;
+	--lit: 1.2;
 }
+
 .modrinth {
-    --hue: 125;
+	--hue: 125;
 }
+
 .steam {
-    --hue: 220;
-    --sat: 1.2;
-    --lit: 0.8;
+	--hue: 220;
+	--sat: 1.2;
+	--lit: 0.8;
 }
 
 .sponsor {
-    --hue: 333;
+	--hue: 333;
 }
 
 .list {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
 }
 
 .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    width: 100%;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	width: 100%;
 
-    .clicky {
-        width: 100%;
+	.clicky {
+		width: 100%;
 
-        :global(.info) {
-            flex: 1;
-        }
-    }
+		:global(.info) {
+			flex: 1;
+		}
+	}
 }

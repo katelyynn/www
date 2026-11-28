@@ -1,4 +1,6 @@
 .badge {
+	cursor: pointer;
+
 	iframe {
 		pointer-events: none;
 	}

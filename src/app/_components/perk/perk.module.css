@@ -41,16 +41,18 @@
 }
 
 .perk_big {
-	text-align: center;
+	display: flex;
+	flex-direction: column;
 
 	&>img {
-		width: 100%;
-		margin-bottom: 6px;
-		image-rendering: auto;
-		border-radius: 6px;
+		width: 60%;
+		margin: 0 0 8px;
 	}
 
 	&>strong {
+		font-size: 1.1em;
+		line-height: 1.2em;
+
 		&>i {
 			margin-left: 6px;
 			font-size: 0.9em;
@@ -62,8 +64,6 @@
 
 	&>p {
 		font-size: 0.9em;
-		margin: 0 auto;
-
-		max-width: 300px;
+		margin: 0;
 	}
 }

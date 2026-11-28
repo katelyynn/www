@@ -3,14 +3,15 @@ import { KathyCard, KathyCardList } from "../_components/card/card";
 import { DiaryItemProps, DiaryList } from "../_components/diary/diary";
 
 export default function Diary() {
-    const entries: DiaryItemProps[] = getDiaryEntries();
+	const entries: DiaryItemProps[] = getDiaryEntries();
 
-    return (
-        <KathyCardList>
-            <KathyCard>
-                <h1>diary</h1>
-                <DiaryList entries={entries} />
-            </KathyCard>
-        </KathyCardList>
-    )
+	return (
+		<KathyCardList>
+			<KathyCard>
+				<h3>diary</h3>
+				<p>find my writings from my head</p>
+				<DiaryList entries={entries} />
+			</KathyCard>
+		</KathyCardList>
+	);
 }

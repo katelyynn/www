@@ -253,7 +253,7 @@ body {
 	align-items: center;
 	gap: 40px;
 
-	padding: unset !important;
+	padding: 0 0 60px 0 !important;
 }
 
 html,
@@ -280,6 +280,7 @@ main {
 	display: flex;
 	flex-direction: column;
 
+	width: 400px;
 	position: relative;
 }
 
@@ -769,4 +770,13 @@ sub {
 
 	display: flex;
 	align-items: end;
+}
+
+footer {
+	color: #FEF5C5;
+	opacity: 0.6;
+
+	a {
+		color: inherit !important;
+	}
 }

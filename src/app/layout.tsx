@@ -68,6 +68,15 @@ export default function RootLayout({
 								</div>
 							</main>
 						</div>
+						<footer>
+							<a
+								href="https://github.com/katelyynn/www"
+								target="_blank"
+							>
+								yuzu
+							</a>{" "}
+							2026
+						</footer>
 					</TRPCReactProvider>
 				</ThemeProvider>
 			</body>

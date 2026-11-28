@@ -10,13 +10,6 @@ import { KathyFooter } from "~/app/_components/footer/footer";
 
 import NextTopLoader from "nextjs-toploader";
 
-import {
-	Bricolage_Grotesque,
-	Gamja_Flower,
-	Hanken_Grotesk,
-	Instrument_Serif,
-	Karla,
-} from "next/font/google";
 import Link from "next/link";
 import { KathyCard } from "./_components/card/card";
 import { KathyAvatar } from "./_components/avatar/avatar";
@@ -26,25 +19,14 @@ import { KathyQuote } from "./_components/quote/quote";
 
 import { ThemeProvider } from "next-themes";
 
-const karla = Bricolage_Grotesque({
-	subsets: ["latin"],
-	weight: "variable",
-});
-
-const instrument = Instrument_Serif({
-	subsets: ["latin"],
-	weight: "400",
-	style: ["normal", "italic"],
-});
-
 export const metadata: Metadata = {
-	title: "katelyn.moe",
+	title: "yuzu.pet",
 	description: "teeheee",
-	icons: [{ rel: "icon", url: "/avatars/kat.webp" }],
-	authors: [{ name: "katelyn", url: "https://katelyn.moe" }],
+	icons: [{ rel: "icon", url: "/favi.webp" }],
+	authors: [{ name: "katelyn", url: "https://yuzu.pet" }],
 	openGraph: {
-		title: "katelyn.moe",
-		siteName: "katelyn.moe",
+		title: "yuzu.pet",
+		siteName: "yuzu.pet",
 		type: "website",
 	},
 };
@@ -53,7 +35,7 @@ export default function RootLayout({
 	children,
 }: Readonly<{ children: React.ReactNode }>) {
 	return (
-		<html lang="en" className={karla.className} suppressHydrationWarning>
+		<html lang="en" suppressHydrationWarning>
 			<body>
 				<ThemeProvider>
 					<TRPCReactProvider>

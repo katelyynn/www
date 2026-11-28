@@ -17,7 +17,7 @@ export default async function Home() {
 				</p>
 				<p>
 					you may know me from{" "}
-					<a href="https://bleh.katelyn.moe" target="_blank">
+					<a href="https://bleh.yuzu.pet" target="_blank">
 						bleh, my last.fm extension
 					</a>, and similar things like that ^^
 				</p>

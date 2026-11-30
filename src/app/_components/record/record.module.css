@@ -78,6 +78,7 @@
 	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
 	width: 100%;
 	gap: 10px 4px;
+	margin-top: 6px;
 }
 
 .cd {
@@ -104,8 +105,12 @@
 }
 
 .note {
-	font-size: 0.9em;
+	font-size: 0.8em;
 	font-weight: bold;
 	color: #897E3C;
 	margin-top: 3px;
+	border: 1px dotted #897E3C;
+	padding: 0 2px;
+
+	width: fit-content;
 }

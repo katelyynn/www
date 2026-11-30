@@ -51,13 +51,13 @@ export default function RootLayout({
 							</main>
 						</div>
 						<footer>
+							developed by yuzu 2026,{' '}
 							<a
 								href="https://github.com/katelyynn/www"
 								target="_blank"
 							>
-								yuzu
-							</a>{" "}
-							2026
+								source codeeee O.O
+							</a>
 						</footer>
 					</TRPCReactProvider>
 				</ThemeProvider>

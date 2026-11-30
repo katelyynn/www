@@ -11,6 +11,8 @@ export default async function Home() {
 		<KathyCardList>
 			<KathyCard full>
 				<h3>projects</h3>
+				<p>here are some of the things i spend time on, mostly rotating between.</p>
+				<h5>music-related</h5>
 				<KathyWorkList>
 					<KathyWork
 						title="bleh"
@@ -20,10 +22,10 @@ export default async function Home() {
 							external: true,
 						}}
 						view_url={{
-							link: "https://bleh.katelyn.moe",
+							link: "https://bleh.yuzu.pet",
 						}}
 						years="2022—2026"
-						image="https://bleh.katelyn.moe/appearance.webp"
+						image="https://bleh.yuzu.pet/appearance.webp"
 					/>
 					<KathyWork
 						title="futaba"
@@ -33,19 +35,6 @@ export default async function Home() {
 							external: true,
 						}}
 						years="2026"
-					/>
-					<KathyWork
-						title="bwaa"
-						bio="brings last.fm back to 2012 while retaining all modern features"
-						source_url={{
-							link: "https://github.com/katelyynn/bwaa",
-							external: true,
-						}}
-						view_url={{
-							link: "/bwaa",
-						}}
-						years="2024—2025"
-						image="bwaa-image.png"
 					/>
 					<KathyWork
 						title="lotus"
@@ -74,6 +63,19 @@ export default async function Home() {
 						}}
 						years="2026"
 					/>
+
+					<KathyWork
+						title="florence"
+						bio="the framework powering bleh (and soon bwaa)"
+						source_url={{
+							link: "https://github.com/katelyynn/florence",
+							external: true,
+						}}
+						years="2022-2026"
+					/>
+				</KathyWorkList>
+				<h5>other</h5>
+				<KathyWorkList>
 					<KathyWork
 						title="clover"
 						bio="all-in-one datapack/mod for pronouns & name colours in chat."
@@ -84,14 +86,22 @@ export default async function Home() {
 						years="2025-2026"
 						image="https://cdn.modrinth.com/data/WG1hTtvW/images/c3574ffa271ce6daa5c3f0ae1f93e9cd7c743d13.png"
 					/>
+				</KathyWorkList>
+				<h5>requires maintenance</h5>
+				<p>these broke at some point or need a re-write</p>
+				<KathyWorkList>
 					<KathyWork
-						title="florence"
-						bio="the framework powering bleh (and soon bwaa)"
+						title="bwaa"
+						bio="brings last.fm back to 2012 while retaining all modern features"
 						source_url={{
-							link: "https://github.com/katelyynn/florence",
+							link: "https://github.com/katelyynn/bwaa",
 							external: true,
 						}}
-						years="2022-2026"
+						view_url={{
+							link: "/bwaa",
+						}}
+						years="2024—2025"
+						image="bwaa-image.png"
 					/>
 				</KathyWorkList>
 			</KathyCard>

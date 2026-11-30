@@ -10,22 +10,22 @@ const config = {
 		return [
 			{
 				source: "/fm",
-				destination: "https://bleh.katelyn.moe",
+				destination: "https://bleh.yuzu.pet",
 				permanent: true,
 			},
 			{
 				source: "/fm/",
-				destination: "https://bleh.katelyn.moe",
+				destination: "https://bleh.yuzu.pet",
 				permanent: true,
 			},
 			{
 				source: "/bleh/",
-				destination: "https://bleh.katelyn.moe",
+				destination: "https://bleh.yuzu.pet",
 				permanent: true,
 			},
 			{
 				source: "/bleh/fm",
-				destination: "https://bleh.katelyn.moe",
+				destination: "https://bleh.yuzu.pet",
 				permanent: true,
 			},
 			{
